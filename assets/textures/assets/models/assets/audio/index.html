@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FF Zombie Shooter</title>
+  <link rel="stylesheet" href="src/ui/hud.css" />
+</head>
+<body>
+  <div id="lobby">
+    <h1>FF ZOMBIE SHOOTER</h1>
+    <div class="modes">
+      <button data-mode="bot">Bot Fight</button>
+      <button data-mode="zombie">Zombie Wave</button>
+      <button data-mode="hybrid">Last Stand</button>
+    </div>
+    <button id="start-btn">ENTER ARENA</button>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="top-bar">
+      <span id="mode-label">MODE: BOT</span>
+      <span id="hp-label">HP: 100</span>
+      <span id="wave-label">WAVE: 1</span>
+    </div>
+    <div id="joystick">MOVE</div>
+    <button id="fire-btn">FIRE</button>
+  </div>
+
+  <canvas id="game-canvas"></canvas>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
