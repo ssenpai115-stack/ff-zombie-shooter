@@ -1,0 +1,26 @@
+name: Build FF Zombie Shooter APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  check-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: List project files
+        run: |
+          echo "Checking project structure..."
+          ls -la
+          mkdir -p dist
+          echo "Placeholder build ready for ff-zombie-shooter" > dist/build-info.txt
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ff-zombie-shooter-info
+          path: dist/build-info.txt
